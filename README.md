@@ -64,69 +64,33 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-HoneyHive AI provides an agent observability and evaluation platform that lets developers trace, monitor, and evaluate AI agents across production traffic. It offers tools for prompt management, dataset building, annotation queues, and real‑time alerts to detect behavior drift, with enterprise‑grade security, compliance, and cost tracking features.
+HoneyHive AI, Inc. provides an Agent Observability and Evaluation Platform that helps enterprises trace, evaluate, monitor, and improve production AI agents across teams, stacks, and sensitive data environments. The platform offers detailed session logs, performance metrics, bias detection, and tools for continuous improvement, enabling secure and compliant AI deployments.
 
-**Areas:** Company · AI · Observability · Agent Evaluation · Platform
+**Areas:** Company · AI · Observability · Agent · Platform
 
 ## HoneyHive AI on APIs.io
 
 Everything profiled for HoneyHive AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/honeyhive-ai/](https://apis.io/providers/honeyhive-ai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (26)
+### APIs (2)
 
-- [HoneyHive AI Alerts API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-alerts-api/) — Define and manage alerts. Alerts evaluate event metrics on a schedule and trigger notifications when configured thresholds are crossed.
-- [HoneyHive AI Charts API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-charts-api/) — Define and manage saved charts. Charts are visualizations that aggregate metrics over time with bucketing, filters, and groupings.
-- [HoneyHive AI Configurations API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-configurations-api/) — Manage prompt configurations, i.e. model parameters, message templates, and response settings that can be versioned and deployed without code changes.
-- [HoneyHive AI Data Plane Api Keys API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-data-plane-api-keys-api/) — Create fine-grained data plane API keys for a project from a provisioning flow, using an organization-rooted key that is permitted to create keys.
-- [HoneyHive AI Datapoints API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-datapoints-api/) — Manage individual records inside datasets, including batch creation and mapping to source events.
-- [HoneyHive AI Datasets API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-datasets-api/) — Curate collections of datapoints used as test sets for evaluations and experiments.
-- [HoneyHive AI Evaluators API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-evaluators-api/) — Manage project-scoped evaluator definitions, immutable versions, publication and archival. Requires a fine-grained data plane API key.
-- [HoneyHive AI Events API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-events-api/) — Read and write trace events. Events are the spans that capture every step of an AI application's execution.
-- [HoneyHive AI Experiments API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-experiments-api/) — Run, retrieve, and compare evaluation runs to measure how prompt or configuration changes affect agent performance.
-- [HoneyHive AI Ingestion Api Keys API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-ingestion-api-keys-api/) — Create ingestion API keys for a project from a provisioning flow, using an organization-rooted data plane key that is permitted to create keys. An ingestion…
-- [HoneyHive AI Metric Versions API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-metric-versions-api/) — Snapshot, list, and deploy versions of a metric's definition so changes can be reviewed and rolled back without losing history.
-- [HoneyHive AI Metrics API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-metrics-api/) — Define and run evaluators, i.e. automated quality checks that score traces against criteria like accuracy, safety, or correctness.
-- [HoneyHive AI Org Members API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-org-members-api/) — List an organization's members, invite people to it, set a member's roles, and remove people from it and from everything in it. Available on self-hosted…
-- [HoneyHive AI Org Templates API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-org-templates-api/) — Read and replace an organization's templates manifest, which defines the metrics and charts that new projects start with. Each workspace gets its own copy…
-- [HoneyHive AI Orgs API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-orgs-api/) — Read an organization's display name and the email domains whose users join it automatically when they sign in, and update its display name.
-- [HoneyHive AI Project Members API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-project-members-api/) — List a project's members, invite people to it, set a member's roles, and remove people from it. Available on self-hosted deployments that do not enable an…
-- [HoneyHive AI Projects API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-projects-api/) — Create and manage projects within a workspace. A project is the container for the events, datasets, evaluations, and alerts logged against it.
-- [HoneyHive AI Queues API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-queues-api/) — Manage annotation queues for human review of traces, turning expert feedback into labeled datasets.
-- [HoneyHive AI Retention Policies API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-retention-policies-api/) — Read and replace scope retention windows, or remove an override to restore inheritance. A window sets how long data is kept. The retention expiry job of the…
-- [HoneyHive AI Roles API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-roles-api/) — Read and replace an organization's roles manifest, which defines its roles and the permissions each one grants. Available on self-hosted deployments only.
-- [HoneyHive AI Sessions API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-sessions-api/) — Group related trace events into sessions, the top-level container for a multi-step or multi-service AI interaction.
-- [HoneyHive AI Usage API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-usage-api/) — Read an organization's usage: events and computed metrics per calendar month, and current user, workspace and project counts.
-- [HoneyHive AI Virtual Dataplanes API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-virtual-dataplanes-api/) — Create and manage virtual data planes. A virtual data plane is a logical tenant boundary inside an organization, hosted on a physical cluster; several…
-- [HoneyHive AI Workspace Members API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-workspace-members-api/) — List a workspace's members, invite people to it, set a member's roles, and remove people from it and from every project in it. Available on self-hosted…
-- [HoneyHive AI Workspace Templates API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-workspace-templates-api/) — Read and replace a workspace's templates manifest, which defines the metrics and charts that new projects in the workspace start with.
-- [HoneyHive AI Workspaces API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-workspaces-api/) — Read and manage workspaces. A workspace groups the projects belonging to one team or environment, and owns the API keys and AI provider secrets its projects…
+- [HoneyHive AI API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-api-2/) — API reference for HoneyHive AI platform
+- [HoneyHive AI API](https://apis.io/apis/honeyhive-ai/honeyhive-ai-api/) — HoneyHive AI API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-04); not the provider's own document.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Agentic access (1)
-
-Which operations an agent can call, which act, and which need a human in the loop.
-
-- [HoneyHive AI Agentic Access](https://apis.io/agentic-access/honeyhive-ai/honeyhive-ai-agentic-access/)
-
-#### JSON Schema (12)
+#### JSON Schema (6)
 
 The data models the API reads and writes.
 
-- [CreateMetricRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-create-metric-request/)
-- [LegacyUpdateEventRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-legacy-update-event-request/)
-- [LegacyUpdateMetricRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-legacy-update-metric-request/)
-- [PatchMemberRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-patch-member-request/)
-- [PostAlertRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-alert-request/)
-- [PostEventRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-event-request/)
-- [PostProjectRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-project-request/)
-- [PostVirtualDataplaneRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-virtual-dataplane-request/)
-- [PostWorkspaceRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-workspace-request/)
-- [PutRetentionPolicyRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-put-retention-policy-request/)
-- [StartSessionRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-start-session-request/)
-- [UpdateMetricRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-update-metric-request/)
+- [PatchV1ProjectsProjectidRunsRunidRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-patch-v1-projects-projectid-runs-runid-request/)
+- [PostSessionStartRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-session-start-request/)
+- [PostSessionStartResponse](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-session-start-response/)
+- [PostV1ProjectsProjectidRunsRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-v1-projects-projectid-runs-request/)
+- [PostV1ProjectsProjectidRunsResponse](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-post-v1-projects-projectid-runs-response/)
+- [PutV1MetricsMetricidRequest](https://apis.io/schemas/honeyhive-ai/honeyhive-ai-put-v1-metrics-metricid-request/)
 
 #### JSON-LD (1)
 
@@ -140,13 +104,11 @@ Spectral rulesets for the provider's contracts.
 
 - [HoneyHive AI API Rules](https://apis.io/rules/honeyhive-ai/honeyhive-ai-rules/)
 
-#### Security (3)
+#### Security (1)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [HoneyHive AI Authentication](https://apis.io/security/honeyhive-ai/honeyhive-ai-authentication/)
 - [HoneyHive AI Domain Security](https://apis.io/security/honeyhive-ai/honeyhive-ai-domain-security/)
-- [HoneyHive AI Trust Center](https://apis.io/security/honeyhive-ai/honeyhive-ai-trust-center/)
 
 #### Plans and pricing (1)
 
@@ -159,62 +121,58 @@ Published plans, tiers and prices.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.honeyhive.ai/)
-- [Documentation](https://docs.honeyhive.ai/)
+- [Documentation](https://docs.honeyhive.ai/v2/introduction/what-is-hhai)
 - [Getting started](https://docs.honeyhive.ai/v2/introduction/tracing-quickstart)
 - [API reference](https://docs.honeyhive.ai/v2/api-reference-autogen/sessions/start-a-new-session)
 - [Pricing](https://www.honeyhive.ai/pricing)
 - [Changelog](https://docs.honeyhive.ai/v2/changelog/product)
 - [Blog](https://www.honeyhive.ai/blog)
-- [Compliance](https://trust.honeyhive.ai/)
+- [Trust centre](https://trust.honeyhive.ai/)
 - [Terms of service](https://honeyhive.ai/terms)
 - [Privacy policy](https://honeyhive.ai/privacy)
 - [GitHub](https://github.com/honeyhiveai)
 
 ## API Evangelist rating
 
-**Kin Score 61.1** — strong · rubric 0.30.0 · scored 2026-12-04
+**Kin Score 56.2** — strong · rubric 0.27.0 · scored 2026-12-04
 
 | Facet | Score |
 |---|---|
-| Discoverability | 73.2 |
-| Contract quality | 67.5 |
+| Discoverability | 57.1 |
+| Contract quality | 55.2 |
 | Contract governance | 79.1 |
-| Operational transparency | 19.0 |
-| Developer ergonomics | 66.0 |
-| Access clarity | 53.6 |
+| Operational transparency | 21.1 |
+| Developer ergonomics | 54.8 |
+| Access clarity | 58.4 |
 
-**Agent readiness 47.6** — agent-ready (gated down from agent-native)
+**Agent readiness 40.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | — |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
-| OpenAPI Examples | partial |
+| Error Semantics | — |
+| OpenAPI Examples | — |
 | Rate Limit Signal | — |
 | Event Surface Described | — |
-| Agent Skills | unknown |
-| Well Known Catalog | — |
-| Consent Identity | signal |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
 | Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
-| Protected Resource Metadata | — |
+| Protected Resource Metadata | verified |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
-| Pagination Ratio | partial |
+| Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
-| Unattended Agent Grants | served (partial credit) |
 
-**Regulatory alignment 21.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 27.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/honeyhive-ai/](https://apis.io/providers/honeyhive-ai/).
 
